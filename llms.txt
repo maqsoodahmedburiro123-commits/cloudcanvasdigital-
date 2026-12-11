@@ -1,0 +1,32 @@
+# CloudCanvas Digital
+
+> Premium digital products for South Asian and Gulf professionals: ATS-optimized resume systems, AI toolkits, automation blueprints and career tools. 119+ instant-download products.
+
+## Key facts
+- 119+ digital products, delivered instantly via Gumroad.
+- Special focus: ATS resume templates, AI prompt toolkits, automation blueprints, Etsy seller kits.
+- Audience: professionals and freelancers in Pakistan, India, UAE and Saudi Arabia.
+- Lifetime updates on most products; commercial use allowed for client work.
+
+## Main pages
+- [Home](https://maqsoodahmedburiro123-commits.github.io/cloudcanvasdigital-/): product catalog overview.
+- [All 119 products](https://maqsoodahmedburiro123-commits.github.io/cloudcanvasdigital-/products.html): searchable, filterable catalog.
+- [Gumroad store](https://cloudcanvasdigital.gumroad.com/): checkout and instant download.
+
+## Popular products
+- [ResumeForge Mega Pack](https://cloudcanvasdigital.gumroad.com/l/resumeforge-mega-pack): ATS-optimized resume templates.
+- [AI Automation Agency Blueprint](https://cloudcanvasdigital.gumroad.com/l/ai-automation-agency-blueprint): automation business playbook.
+- [Digital Empire Blueprint](https://cloudcanvasdigital.gumroad.com/l/digital-empire-blueprint): digital product business guide.
+- [Etsy Seller Complete Launch Kit](https://cloudcanvasdigital.gumroad.com/l/etsy-seller-complete-launch-kit): Etsy launch templates and checklists.
+
+## Free tools and related sites
+- [AI Prompt Enhancer](https://promptenhancer-50h.pages.dev/): free prompt improvement tool.
+- [Free AI prompt libraries](https://cloudcanvasdigital.netlify.app/): searchable ChatGPT, Midjourney, Sora and Veo prompts.
+- [Repo // Automate](https://reposautomation.netlify.app/): curated GitHub repos and n8n workflows.
+- [Blog](https://cloudcanvasdigital.blogspot.com/): guides and updates.
+
+## FAQ
+- Files are delivered instantly via Gumroad; access stays in the Gumroad library.
+- ResumeForge templates are engineered for major ATS used in the Gulf and South Asia.
+- Most products include lifetime free updates.
+- Commercial use is allowed for client work and your own business; reselling raw files is not allowed.
